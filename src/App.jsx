@@ -1,11 +1,12 @@
 
+
 import { Routes, Route, useLocation } from "react-router";
 import { AnimatePresence } from "motion/react";
 
 import { ThemeProvider } from "./context/ThemeContext";
 
-import Footer from "./components/Footer";
-import Navbar from "./components/Navbar";
+import Footer from "./Components/Footer";
+import Navbar from "./Components/Navbar";
 
 import Home from "./Pages/Home";
 import About from "./Pages/About";
@@ -15,6 +16,7 @@ import Contact from "./Pages/Contact";
 import Resume from "./Pages/Resume";
 import Admin from "./Pages/Admin";
 import Settings from "./Pages/Settings";
+
 
 export default function App() {
   const location = useLocation();
