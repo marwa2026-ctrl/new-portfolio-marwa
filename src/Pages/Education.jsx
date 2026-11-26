@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
-import PageTransition from "../components/PageTransition";
-import SectionHeading from "../components/SectionHeading";
+import PageTransition from "../Components/PageTransition";
+import SectionHeading from "../Components/SectionHeading";
 import { education } from "../data/portfolio";
 
 export default function Education() {

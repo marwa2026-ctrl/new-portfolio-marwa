@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { FiArrowUpRight, FiExternalLink, FiHeart } from "react-icons/fi";
-
-import PageTransition from "../components/PageTransition";
-import SectionHeading from "../components/SectionHeading";
+import PageTransition from "../Components/PageTransition";
+import SectionHeading from "../Components/SectionHeading";
 import { projects } from "../data/portfolio";
 
 import bootcampImage from "../assets/image/Screenshot 2026-09-10 092852.png";
