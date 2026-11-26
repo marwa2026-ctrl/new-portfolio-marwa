@@ -5,7 +5,7 @@ import { AnimatePresence } from "motion/react";
 import { ThemeProvider } from "./context/ThemeContext";
 
 import Footer from "./components/Footer";
-import Navbar from "./Components/Navbar";
+import Navbar from "./components/Navbar";
 
 import Home from "./Pages/Home";
 import About from "./Pages/About";
@@ -13,7 +13,7 @@ import Projects from "./Pages/Projects";
 import Education from "./Pages/Education";
 import Contact from "./Pages/Contact";
 import Resume from "./Pages/Resume";
-import Admin from "./components/Footer";
+import Admin from "./Pages/Admin";
 import Settings from "./Pages/Settings";
 
 export default function App() {
@@ -33,9 +33,8 @@ export default function App() {
               <Route path="/education" element={<Education />} />
               <Route path="/resume" element={<Resume />} />
               <Route path="/contact" element={<Contact />} />
-                <Route path="/admin" element={<Admin />} />
-                <Route path="/settings" element={<Settings />} />
-
+              <Route path="/admin" element={<Admin />} />
+              <Route path="/settings" element={<Settings />} />
             </Routes>
           </AnimatePresence>
         </main>
